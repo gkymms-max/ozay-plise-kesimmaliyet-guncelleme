@@ -1,0 +1,1 @@
+# ozay-plise-kesimmaliyet-guncelleme
